@@ -24,6 +24,7 @@ SOURCE_DIRS ?= ../assets/build/
 
 all_source_dirs := ./ $(wildcard ./**/) $(SOURCE_DIRS)
 include_options := $(patsubst %,-I %,$(SMSINC_DIR) $(all_source_dirs))
+# USEPSGLIB := true
 ifeq ("$(USEPSGLIB)", "1")
 psglib := $(SMSLIB_DIR)/PSGlib.lib
 psgmacro := -DUSEPSGLIB
